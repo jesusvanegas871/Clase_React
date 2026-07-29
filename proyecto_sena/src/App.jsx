@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import cr7 from './assets/SIUU.JPG'
+import cr7 from './assets/SIUU.jpg'
 import './App.css'
 import MyButton from './modules/MyButton'
 import MyText from './modules/Texto'
